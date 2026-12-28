@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip project
-       run: unzip -q "TgVault (1).zip"
+        run: unzip -q ./*.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
